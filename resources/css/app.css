@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+body {
+    font-family: 'Instrument Sans', sans-serif;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #3B82F6;
+    border-radius: 5px;
+}
